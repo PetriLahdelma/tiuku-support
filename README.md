@@ -1,4 +1,4 @@
-[![Tiuku support. Six clock scenes, from the warm Hehku gradient to the overlapping arcs of Kaari.](tiuku-support.webp)](https://petrilahdelma.github.io/tiuku-support/)
+[![Tiuku support. Six clock scenes, from the warm Hehku gradient to the overlapping arcs of Kaari.](docs/tiuku-support.webp)](https://petrilahdelma.github.io/tiuku-support/)
 
 # Tiuku support
 
