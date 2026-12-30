@@ -20,6 +20,8 @@ Tiuku is an ambient clock for iPhone, iPad and Mac. This is the public home for 
 
 **What is free?** Nine backgrounds, five clocks, three saved looks, the timer and the chimes, and the widgets on iPhone and iPad. Tiuku Pro opens the rest, with one payment for iPhone, iPad and Mac.
 
+**How do I see my clock while my iPhone charges?** Open **Settings → Show while charging** in Tiuku and follow the steps once. Then connect the charger and your clock opens by itself. If your iPhone is locked, look at it to unlock it. If it asks for your passcode, enter it. With Touch ID, unlock it first.
+
 **How do I get Pro back on a new device?** Open **Tiuku Pro** in Tiuku and choose **Restore purchase**. Use the Apple Account that bought it.
 
 **Can I slow the background down?** Open **Customise → Shader** and move **Speed** to the left.
